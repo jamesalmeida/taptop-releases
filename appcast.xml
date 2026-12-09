@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.08.4)</title>
+      <pubDate>Wed, 09 Dec 2026 02:29:55 GMT</pubDate>
+      <sparkle:version>2026.12.08.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixes a false "Open at login needs TapTop in your Applications folder" message on a fresh install; &lt;strong&gt;Open at Login&lt;/strong&gt; now shows as off until you turn it on. Also the first build delivered through &lt;strong&gt;Check for Updates…&lt;/strong&gt;.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.08.4/TapTop-0.1.0-2026.12.08.4.dmg" length="2812466" type="application/octet-stream" sparkle:edSignature="C44fEqmXiUdrhW8zECpfm1e02WO4gFh0V7uzdZD9tTWZXOoH3Gtd3pjLQOEbKULqdHMyENGFuhtpNQRRjqfUDA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.08.3)</title>
       <pubDate>Wed, 09 Dec 2026 01:37:15 GMT</pubDate>
       <sparkle:version>2026.12.08.3</sparkle:version>
