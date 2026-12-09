@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.08.5)</title>
+      <pubDate>Wed, 09 Dec 2026 06:13:06 GMT</pubDate>
+      <sparkle:version>2026.12.08.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Groundwork for controlling one Mac from another. &lt;strong&gt;Paired Devices&lt;/strong&gt; (menu and Home window) now has two lists: &lt;strong&gt;Devices that can control this Mac&lt;/strong&gt;, with &lt;strong&gt;Revoke Access…&lt;/strong&gt;, and &lt;strong&gt;Macs you control&lt;/strong&gt;, with &lt;strong&gt;Forget…&lt;/strong&gt; (empty until the Mac client arrives). Removing a device from one list leaves the other direction alone. Your existing paired devices move to the first list automatically. A Mac now refuses to pair with itself. Paired devices are also saved more safely, so an interrupted save can no longer empty the list. Mac only; no new TestFlight build.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.08.5/TapTop-0.1.0-2026.12.08.5.dmg" length="3072474" type="application/octet-stream" sparkle:edSignature="4cYrOeWGx1jmh+mboSwwcfCy88yds0h4dhFgY3/FLvU5pBR4uaZUCA55mJdEPwacwtMuoc2lDPQM5fvUSR7QCw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.08.4)</title>
       <pubDate>Wed, 09 Dec 2026 02:29:55 GMT</pubDate>
       <sparkle:version>2026.12.08.4</sparkle:version>
