@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.4)</title>
+      <pubDate>Thu, 10 Dec 2026 22:17:15 GMT</pubDate>
+      <sparkle:version>2026.12.10.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Session input, Dock auto-hide, and app switching fixes from testing on a Mac mini and iPhone Duo. &lt;strong&gt;Mac Dock auto-hide:&lt;/strong&gt; TapTop now toggles macOS Dock auto-hide on during a stream (if it was off before) so apps fill the full display height, and puts it back on disconnect, quit, crash, or reboot. &lt;strong&gt;Open-apps dock:&lt;/strong&gt; tapping an app now brings its window into full view even when it was hidden with ⌘H, minimized to the Dock (TapTop waits for the window to leave the Dock before resizing it), or had every window closed (TapTop asks it to open one, as clicking its Dock icon does); Electron and Chromium windows fill too. &lt;strong&gt;Trackpad on the keys:&lt;/strong&gt; after you slide on the keyboard to move the pointer, the keys stay a trackpad for a second after you lift, so a tap clicks and a two-finger tap right-clicks; each tap keeps it a trackpad a moment longer, and tapping the bar or waiting brings the keys back. Two-finger taps are recognised more reliably, and on Duo laptop the Mac display itself is now a trackpad too. &lt;strong&gt;Input modes:&lt;/strong&gt; the bar's leading button opens a picker with &lt;strong&gt;Auto&lt;/strong&gt; (tap to type, slide to point), &lt;strong&gt;Mouse&lt;/strong&gt; (the whole keyboard area is a trackpad), &lt;strong&gt;Mac&lt;/strong&gt; (opaque keys, every tap types), and &lt;strong&gt;iOS&lt;/strong&gt; (the system keyboard, for emoji, accents, and swipe typing). &lt;strong&gt;Focus Input:&lt;/strong&gt; a new button next to &lt;strong&gt;+&lt;/strong&gt; focuses the frontmost Mac app's text box, such as a chat composer, so you can type straight away (needs this build on the Mac too). &lt;strong&gt;Keyboard:&lt;/strong&gt; Shift, Return, Delete, the microphone, and arrow keys now draw at the same size and weight as the letters. &lt;strong&gt;Session settings:&lt;/strong&gt; &lt;strong&gt;End Session&lt;/strong&gt; is now at the top. &lt;strong&gt;Remote updates:&lt;/strong&gt; a Mac's update pill no longer gets stuck at &lt;strong&gt;Checking…&lt;/strong&gt;; it now reads &lt;strong&gt;Checking for updates…&lt;/strong&gt; and always settles.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.4/TapTop-0.1.0-2026.12.10.4.dmg" length="7538074" type="application/octet-stream" sparkle:edSignature="XVuongJxLi4UbOGtTcqZroXRupOP4+SDnH6WGnCSZES0rgW2GjTU0ky3ne0iw+AHHrwtzucWBEzKHt+5dTGWCQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.3)</title>
       <pubDate>Thu, 10 Dec 2026 20:52:07 GMT</pubDate>
       <sparkle:version>2026.12.10.3</sparkle:version>
