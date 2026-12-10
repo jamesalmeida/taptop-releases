@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.1)</title>
+      <pubDate>Thu, 10 Dec 2026 16:15:47 GMT</pubDate>
+      <sparkle:version>2026.12.10.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Complete M2 MVP beta across Mac and iOS, plus the headless-Mac video fix. &lt;strong&gt;Headless Mac &amp;amp; video reliability:&lt;/strong&gt; fixes "Couldn't Start Video" on headless Macs where macOS removes its synthetic dummy display when TapTop creates a virtual display, waits for ScreenCaptureKit to publish newly created displays, and creates a fresh capture pipeline per session so ending or retrying a session never stalls future connections. Also fixes immediate Mac restore when you tap &lt;strong&gt;End&lt;/strong&gt; on iOS (instead of waiting for the detach grace period). &lt;strong&gt;Live session controls &amp;amp; shortcuts:&lt;/strong&gt; adds the in-session settings sheet (&lt;strong&gt;Text Size&lt;/strong&gt; presets, &lt;strong&gt;Picture Mode&lt;/strong&gt; Fit/Edge-to-Edge/Actual Size, &lt;strong&gt;Hide Menu Bar&lt;/strong&gt; via client-side crop without touching macOS settings, &lt;strong&gt;Full-Screen Apps&lt;/strong&gt;, live &lt;strong&gt;Clipboard Sync&lt;/strong&gt; toggle/pause, and confirmed &lt;strong&gt;End Session&lt;/strong&gt;), the hinge and shortcut bar with live Mac window/app switching and frontmost-app context, and a two-step &lt;strong&gt;Custom Shortcut Builder&lt;/strong&gt;. &lt;strong&gt;Opt-in clipboard sync:&lt;/strong&gt; disabled by default; when turned on, text syncs end-to-end encrypted between Mac and iOS while skipping concealed/password-manager items and using local-only writes on iOS. &lt;strong&gt;iPad, iPhone Duo &amp;amp; Design System:&lt;/strong&gt; adds full-width and landscape-resizable iPad keyboard layouts, Duo laptop zero-margin lower-half docking, Duo open/book floating keyboard avoiding the fold, automatic external keyboard hiding, tactile haptics, App Settings with Activity Log preview/export and Feedback, and a unified dark-palette design system across every Mac and iOS screen with Increase Contrast and Reduce Motion support.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.1/TapTop-0.1.0-2026.12.10.1.dmg" length="7099965" type="application/octet-stream" sparkle:edSignature="ZfKPP3cTSIPh0cw2IPA65XuDXdxIakdOseF/KQR3Hc84xkbsHfzm9V7YngBHsXFbkc1FjnlZgGUgyQi7nQDRBQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.09.2)</title>
       <pubDate>Thu, 10 Dec 2026 06:15:15 GMT</pubDate>
       <sparkle:version>2026.12.09.2</sparkle:version>
