@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.3)</title>
+      <pubDate>Thu, 10 Dec 2026 20:52:07 GMT</pubDate>
+      <sparkle:version>2026.12.10.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixes sessions dropping and the Mac getting stuck as &lt;strong&gt;Mac Is Busy&lt;/strong&gt; after a network blip, plus on-device diagnostic logging. &lt;strong&gt;Session drop fixes:&lt;/strong&gt; a video quality change no longer stops the Mac from hearing your iPhone or iPad (it was dropping healthy sessions after 15 s), quality changes that only adjust bitrate or frame rate no longer restart screen capture, and the Mac now waits properly for capture to stop when a session detaches. &lt;strong&gt;Restore fixes:&lt;/strong&gt; ending or replacing a session can no longer hang partway through, so the Mac's display resolution and windows are always put back, even if the network or video encoder stalls. &lt;strong&gt;No more self-lockout:&lt;/strong&gt; reconnecting from the same device while the Mac is still resuming or restoring your previous session now gets you straight back in instead of &lt;strong&gt;Mac Is Busy&lt;/strong&gt;; other devices still see &lt;strong&gt;Mac Is Busy&lt;/strong&gt;. &lt;strong&gt;Mac app:&lt;/strong&gt; opening TapTop from Applications or Spotlight while it is already running (for example when its menu-bar icon is hidden on a narrow screen) now brings up the Home window with &lt;strong&gt;End Active Session&lt;/strong&gt; and &lt;strong&gt;Put Windows Back&lt;/strong&gt;, and the Home window opens by itself after a crash when windows need putting back. &lt;strong&gt;Diagnostics:&lt;/strong&gt; TapTop now keeps a small redacted log file on your device (Mac: &lt;code&gt;~/Library/Logs/TapTop/&lt;/code&gt;, at most 6 MB; Settings → Diagnostics → &lt;strong&gt;Reveal Log File in Finder&lt;/strong&gt;), and a new &lt;strong&gt;Verbose Diagnostics Logging&lt;/strong&gt; switch in Settings → Diagnostics on Mac and iOS records extra detail. Logs never include screen contents, keystrokes, clipboard, window titles, or addresses, and never leave your device unless you export them.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.3/TapTop-0.1.0-2026.12.10.3.dmg" length="7471942" type="application/octet-stream" sparkle:edSignature="t/WXl5ywZmuTxy+aQlBECiUNBkPbvzrPg52H98OrWK6vYgZzSEj9gfGBYP4S52JDKmqleDThhDmqh2VYRUHABA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.2)</title>
       <pubDate>Thu, 10 Dec 2026 19:47:42 GMT</pubDate>
       <sparkle:version>2026.12.10.2</sparkle:version>
