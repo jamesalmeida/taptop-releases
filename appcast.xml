@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.09.1)</title>
+      <pubDate>Thu, 10 Dec 2026 01:12:48 GMT</pubDate>
+      <sparkle:version>2026.12.09.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;First end-to-end M1 internal alpha across Mac and iOS. &lt;strong&gt;Pairing:&lt;/strong&gt; pair your iPhone or iPad with your Mac over the local network or Tailscale by scanning the Mac's QR code, tapping a discovered Mac on Bonjour, or entering a host address with a 6-digit confirmation code shown on both screens (no accounts; keys stay on your devices). &lt;strong&gt;Encrypted sessions:&lt;/strong&gt; live HEVC screen streaming over end-to-end encrypted UDP + TCP Noise transport with adaptive bitrate and frame pacing, virtual display adaptation to match your iPhone, iPad, or iPhone Duo aspect ratio, and a privacy curtain across Mac displays (&lt;code&gt;⌃⌥⌘Esc&lt;/code&gt; on the Mac always exits immediately). &lt;strong&gt;Control:&lt;/strong&gt; full Mac pointer and multi-touch gesture control (tap, double-tap, two-finger right-click/scroll, pinch zoom, long-press drag) plus an on-screen Mac keyboard with sticky modifiers, function/navigation keys, international layouts, and a lower-half dock in iPhone Duo laptop posture. &lt;strong&gt;Resilience and settings:&lt;/strong&gt; backgrounding the iOS app detaches and resumes cleanly on return, a crash-safe restore journal puts displays and windows back after unexpected exits (plus &lt;strong&gt;Put Windows Back&lt;/strong&gt; in the Mac menu), and &lt;strong&gt;Settings…&lt;/strong&gt; on the Mac adds display adaptation, privacy curtain, remote-access toggle, and Tailscale address copy. &lt;strong&gt;Known M1 gaps:&lt;/strong&gt; &lt;strong&gt;Lock on session end&lt;/strong&gt; is saved in settings but does not lock macOS yet (waiting on the lock-screen spike), the iOS keyboard's Voice key is a placeholder until on-device dictation lands, and internet relay outside LAN/Tailscale comes in M2.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.09.1/TapTop-0.1.0-2026.12.09.1.dmg" length="5597225" type="application/octet-stream" sparkle:edSignature="euQEznCBIrml5hS+I8kc4Uz6F027WGMJZ5pyfUHBXrfgjI66VO8uC05fu7R/wdzg1SaM5D4+7d0NNzTrRMi+Dw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.08.5)</title>
       <pubDate>Wed, 09 Dec 2026 06:13:06 GMT</pubDate>
       <sparkle:version>2026.12.08.5</sparkle:version>
