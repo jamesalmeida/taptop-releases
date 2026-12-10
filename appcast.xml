@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.6)</title>
+      <pubDate>Thu, 10 Dec 2026 23:56:59 GMT</pubDate>
+      <sparkle:version>2026.12.10.6</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Smoother first-time Mac setup and automatic Tailscale fallback away from home. &lt;strong&gt;Automatic Tailscale routes (#212):&lt;/strong&gt; Macs running Tailscale now send their Tailscale MagicDNS name and IP over the encrypted session right after connecting, so both newly paired Macs and Macs you already paired save and refresh their Tailscale route automatically with no re-pairing. At home TapTop still prefers direct Wi-Fi; away from home on cellular it falls back to Tailscale automatically, and &lt;strong&gt;Your Macs&lt;/strong&gt; shows &lt;strong&gt;Tailscale&lt;/strong&gt; (or a reminder to turn on Tailscale on your phone) instead of just &lt;strong&gt;Offline&lt;/strong&gt;. &lt;strong&gt;First-run Mac permissions:&lt;/strong&gt; opening TapTop on a Mac missing Screen Recording or Device Control now opens &lt;strong&gt;Permissions Setup&lt;/strong&gt; automatically, and &lt;strong&gt;Verify Screen Access&lt;/strong&gt; triggers macOS's ScreenCaptureKit consent alert during setup before any session starts. &lt;strong&gt;No more consent lockout:&lt;/strong&gt; on macOS 15+, the privacy curtain now waits until capture delivers its first real frame, so if macOS ever pops the bypass-picker &lt;strong&gt;Allow&lt;/strong&gt; dialog, your Mac's trackpad and keyboard stay unblocked to click &lt;strong&gt;Allow&lt;/strong&gt;.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.6/TapTop-0.1.0-2026.12.10.6.dmg" length="7641256" type="application/octet-stream" sparkle:edSignature="Umu5LpunSX99SLamuKTKdQ4K3mZyfzyFRu7FNCyDyYtFEo5st01umPPcNBWT56lHC7Pnnu3uaez/3swafWuNBA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.5)</title>
       <pubDate>Thu, 10 Dec 2026 23:37:06 GMT</pubDate>
       <sparkle:version>2026.12.10.5</sparkle:version>
