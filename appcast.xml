@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.5)</title>
+      <pubDate>Thu, 10 Dec 2026 23:37:06 GMT</pubDate>
+      <sparkle:version>2026.12.10.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixes from testing on a Mac mini and iPhone Duo. &lt;strong&gt;Unfolding mid-session:&lt;/strong&gt; opening or folding the Duo during a session no longer freezes the stream and ends it with &lt;strong&gt;Couldn't Start Video&lt;/strong&gt;; the Mac now stops screen capture before resizing its display, then starts it again, and ending a session can no longer stall on a stuck capture or video encoder. &lt;strong&gt;iOS keyboard:&lt;/strong&gt; choosing &lt;strong&gt;iOS&lt;/strong&gt; in the input picker now reliably brings up the system keyboard; if it can't, the picker goes back to &lt;strong&gt;Auto&lt;/strong&gt; so dragging on the keys still moves the pointer. &lt;strong&gt;Remote updates:&lt;/strong&gt; &lt;strong&gt;Checking for updates…&lt;/strong&gt; now spans the full width of the Mac's card instead of wrapping, always settles within about 15 seconds, and a Mac that has been running for hours checks its update feed again when you open &lt;strong&gt;Your Macs&lt;/strong&gt; (at most every 15 minutes).&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.5/TapTop-0.1.0-2026.12.10.5.dmg" length="7563089" type="application/octet-stream" sparkle:edSignature="5cQKed6VHCrb7PjdJfT2NpmCO/qEU5Iy5kWyQ6Oz6b+M2fOIFqB2vTNakplZlp6MwQaUnVTsYoFSfHe9ZbQJCw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.4)</title>
       <pubDate>Thu, 10 Dec 2026 22:17:15 GMT</pubDate>
       <sparkle:version>2026.12.10.4</sparkle:version>
