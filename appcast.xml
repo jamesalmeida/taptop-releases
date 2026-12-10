@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.2)</title>
+      <pubDate>Thu, 10 Dec 2026 19:47:42 GMT</pubDate>
+      <sparkle:version>2026.12.10.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Major usability, reliability, and remote-management update across Mac and iOS. &lt;strong&gt;Session UI &amp;amp; trackpad keyboard:&lt;/strong&gt; the Mac display now fits strictly in the available space above the docked shortcut bar and keyboard (re-adapting to full screen when you hide the keyboard and back when you show it, without reconnecting), the HUD starts collapsed in the corner, and dragging anywhere on the keyboard smoothly fades the keycaps into a trackpad surface while lifting brings the keys back. &lt;strong&gt;Scrollable open-apps dock &amp;amp; tap-to-fill switching:&lt;/strong&gt; the bar above the keyboard now displays all open Dock apps from your Mac with real app icons in a horizontally swipe-scrollable strip; tapping an app switches to it and expands its window to fill the session display's usable area (not macOS native fullscreen, so you can still drag or resize the window freely and original frames restore on session end), while long-pressing offers Minimize, Zoom, and Close. &lt;strong&gt;Remote Mac host updates:&lt;/strong&gt; check Mac update status and install updates remotely from your paired iPhone, iPad, or Mac (one Mac or &lt;strong&gt;Update All&lt;/strong&gt;) over an authenticated management channel without interrupting display state or triggering the privacy curtain. &lt;strong&gt;Mac reliability &amp;amp; restore fixes:&lt;/strong&gt; fixes the privacy-curtain / ScreenCaptureKit consent deadlock (the curtain now engages only after capture starts, so macOS permission dialogs stay clickable), prevents invisible input blockers on mirrored/headless displays, verifies post-teardown display resolution restore with retry, replaces stale sessions from the same device immediately (eliminating 5-minute "Mac Is Busy" self-lockouts), and makes &lt;strong&gt;End Active Session&lt;/strong&gt; work reliably from the Mac.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.2/TapTop-0.1.0-2026.12.10.2.dmg" length="7425753" type="application/octet-stream" sparkle:edSignature="xj8wrQsg7CEJGgNZNo3GItdozJLH/MumTZzYWPqW1MuR86pfX8WHiwJHvgJ9PDE9vV/wDfW+K/lMedZdq75GCw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.1)</title>
       <pubDate>Thu, 10 Dec 2026 16:15:47 GMT</pubDate>
       <sparkle:version>2026.12.10.1</sparkle:version>
