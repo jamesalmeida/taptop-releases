@@ -6,6 +6,15 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.09.2)</title>
+      <pubDate>Thu, 10 Dec 2026 06:15:15 GMT</pubDate>
+      <sparkle:version>2026.12.09.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Adds a macOS permissions setup flow and Mac-to-Mac client sessions. &lt;strong&gt;Permissions:&lt;/strong&gt; a new &lt;strong&gt;Permissions…&lt;/strong&gt; window (from the menu bar, the Home window's &lt;strong&gt;Set Up Permissions…&lt;/strong&gt; button, and Settings → Diagnostics) checks Screen &amp;amp; System Audio Recording, Device Control and Data Access (Accessibility on macOS 15–26), Local Network, Input Monitoring, and Open at Login with live status, &lt;strong&gt;Request Access&lt;/strong&gt; prompts, direct &lt;strong&gt;Open Settings&lt;/strong&gt; links, &lt;strong&gt;Show in Finder&lt;/strong&gt;, and &lt;strong&gt;Quit &amp;amp; Reopen&lt;/strong&gt; when macOS requires a relaunch. The menu bar and Home status now flip to &lt;strong&gt;Ready to connect&lt;/strong&gt; once required permissions are granted. &lt;strong&gt;Mac-to-Mac client:&lt;/strong&gt; &lt;strong&gt;Connect to a Mac…&lt;/strong&gt; (&lt;code&gt;⇧⌘K&lt;/code&gt;) lets you discover, pair with (6-digit code or pasted pairing link), and control another Mac in a native session window with full keyboard, system shortcuts, pointer, and trackpad input over LAN, Tailscale, or direct address. &lt;strong&gt;Also included:&lt;/strong&gt; host window/app enumeration and shortcut execution for the shortcut bar, opt-in clipboard sync groundwork, and completed log redaction/feedback diagnostics. Mac only; no new TestFlight build.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.09.2/TapTop-0.1.0-2026.12.09.2.dmg" length="7211816" type="application/octet-stream" sparkle:edSignature="9nwtDESsqN4OJ59z3lJJHjn/mGm5JLaZIekCZTgM9yhqjgOo39h9B6tiu/oq/dFL8fyGN0kg/tvZME676NzVBQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.09.1)</title>
       <pubDate>Thu, 10 Dec 2026 01:12:48 GMT</pubDate>
       <sparkle:version>2026.12.09.1</sparkle:version>
