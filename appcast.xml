@@ -6,6 +6,21 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.11.2)</title>
+      <pubDate>Fri, 11 Dec 2026 19:56:40 GMT</pubDate>
+      <sparkle:version>2026.12.11.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Mid-session video freeze fixes, restore recovery &amp;amp; Dismiss action, remote update confirmation fix, and Tailscale Details status.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No more mid-session video freeze on quality-rung step-downs or UDP drops (Mac + iOS):&lt;/strong&gt; adaptive quality resolution changes (such as stepping down to &lt;code&gt;1280px&lt;/code&gt; on cellular/congested links) now resize the live ScreenCaptureKit stream in place (&lt;code&gt;updateConfiguration&lt;/code&gt;) with a bounded timeout instead of stopping and restarting capture, and a lost bound UDP media socket now triggers an immediate detach and automatic resume instead of silently freezing video while TCP input keeps running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Unbreakable restore &amp;amp; Dismiss action (Mac):&lt;/strong&gt; when restore couldn't finish (for example if Accessibility is off after an update or a single window couldn't move back), the Mac Home window now explains why instead of always saying "Couldn't restore your display", adds &lt;strong&gt;Open Permissions…&lt;/strong&gt; when Accessibility is needed, and adds &lt;strong&gt;Dismiss&lt;/strong&gt; / &lt;strong&gt;Dismiss Restore Alert&lt;/strong&gt; so you can clear a stuck restore alert and accept new sessions without touching Terminal.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Remote Mac update confirmation fixed (iOS + Mac client):&lt;/strong&gt; tapping &lt;strong&gt;Update&lt;/strong&gt; (or &lt;strong&gt;Update All&lt;/strong&gt;) in the confirmation dialog now actually starts the headless Mac update instead of silently dismissing, and the prompt presents as a centered alert instead of a bottom-anchored popover on iPad and iPhone Duo.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mac Details Tailscale status badge (iOS):&lt;/strong&gt; the Mac &lt;strong&gt;Details&lt;/strong&gt; screen now shows &lt;strong&gt;Tailscale&lt;/strong&gt; (and the local-VPN hint when Tailscale is off) instead of hardcoded &lt;strong&gt;Offline&lt;/strong&gt; whenever you are off Wi-Fi, and refreshes Tailscale status on appear.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.11.2/TapTop-0.1.0-2026.12.11.2.dmg" length="9571415" type="application/octet-stream" sparkle:edSignature="nGmgSZXxQK8HhNRTg7dF/BSJ9QbJOoVntFCkvVnhNOvNPhE6CJLdNngHv3SJOJJyvkTYilG2tqr3Y+b1i/vLDg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.11.1)</title>
       <pubDate>Fri, 11 Dec 2026 13:50:52 GMT</pubDate>
       <sparkle:version>2026.12.11.1</sparkle:version>
