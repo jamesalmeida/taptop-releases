@@ -6,6 +6,25 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.11.1)</title>
+      <pubDate>Fri, 11 Dec 2026 13:50:52 GMT</pubDate>
+      <sparkle:version>2026.12.11.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Remote update &amp;amp; Tailscale cellular fixes, iPad multitasking, full VoiceOver accessibility, localization, support bundles, and licensing groundwork.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Remote update &amp;amp; Tailscale cellular fixes (iOS + Mac client):&lt;/strong&gt; fixed an arm64 Release bug that silently dropped available Mac updates on TestFlight, raised the direct/Tailscale timeout from 3 s to 10 s for cellular links, added automatic update checks on Bonjour/Tailscale discovery plus per-Mac &lt;strong&gt;Check for Updates&lt;/strong&gt; in &lt;code&gt;•••&lt;/code&gt; / &lt;strong&gt;Details&lt;/strong&gt;, showed build numbers on build-only updates, and added &lt;strong&gt;Copy&lt;/strong&gt; to the iOS and macOS Activity Logs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;iPad multitasking &amp;amp; Stage Manager:&lt;/strong&gt; sessions now reflow smoothly across Split View, Slide Over (compact 320 pt shortcut bar &amp;amp; HUD), and Stage Manager resizes without reconnecting, showing a non-blocking &lt;strong&gt;Resizing Mac display…&lt;/strong&gt; status while the Mac adapts and preserving the original restore snapshot across repeated resizes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accessibility &amp;amp; VoiceOver:&lt;/strong&gt; the live Mac display is now a rich VoiceOver element with custom pointer and session actions so nothing requires gestures; session transitions post deduplicated announcements; Dynamic Type scales cleanly up to AX3 with large-content-viewer support; and Escape dismisses sheets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Localization &amp;amp; RTL:&lt;/strong&gt; externalized 1,481 user-facing strings across 7 String Catalogs with plural variations and locale-aware date, number, unit, and list formatting, plus automated double-length pseudo-localization and right-to-left layout checks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Support diagnostics bundle:&lt;/strong&gt; one-tap &lt;strong&gt;Export Support Bundle&lt;/strong&gt; in Settings and Activity Log on both iOS and macOS with a live exact-bytes text/JSON preview, double redaction, and an opt-in attachment toggle in iOS Feedback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Trial &amp;amp; Lemon Squeezy licensing (Mac, unenforced in beta):&lt;/strong&gt; adds the 7-day trial clock, Lemon Squeezy activation/validation/deactivation, signed Keychain receipts with 14-day offline grace, and macOS &lt;strong&gt;Settings → License&lt;/strong&gt; (bypassed while &lt;code&gt;licensingEnforcement&lt;/code&gt; is off).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Legal, privacy, &amp;amp; App Store readiness:&lt;/strong&gt; added &lt;code&gt;PrivacyInfo.xcprivacy&lt;/code&gt; manifests for both apps, wired &lt;strong&gt;Privacy Policy&lt;/strong&gt;, &lt;strong&gt;Terms of Service&lt;/strong&gt;, &lt;strong&gt;Security Overview&lt;/strong&gt;, and &lt;strong&gt;Support&lt;/strong&gt; links into Settings on both apps, and updated iOS Feedback to offer &lt;strong&gt;Share Feedback&lt;/strong&gt; / &lt;strong&gt;Copy Feedback&lt;/strong&gt; when no upload endpoint is configured.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stability &amp;amp; leak fixes:&lt;/strong&gt; fixed 5 client and LAN transport lifecycle leaks (&lt;code&gt;ClientSession&lt;/code&gt;, &lt;code&gt;ClientConnection&lt;/code&gt;, abandoned update installs, &lt;code&gt;LANClientConnection&lt;/code&gt;, and listener stop races).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.11.1/TapTop-0.1.0-2026.12.11.1.dmg" length="9541043" type="application/octet-stream" sparkle:edSignature="ocaz41KvI9hi2vu36gxWNxBkEZlWqIvX9C1gqmArs3NqA0of9Ftv1wLOtYurnmedG7MQBIJtw1G6bXaJLur7BA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.7)</title>
       <pubDate>Fri, 11 Dec 2026 03:31:39 GMT</pubDate>
       <sparkle:version>2026.12.10.7</sparkle:version>
