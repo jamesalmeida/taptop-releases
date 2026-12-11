@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.11.3)</title>
+      <pubDate>Fri, 11 Dec 2026 22:34:45 GMT</pubDate>
+      <sparkle:version>2026.12.11.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixes the video encoder bitrate deadlock and migrates legacy edge-clipping display settings.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fixed video encoder deadlock on adaptive bitrate changes (Mac):&lt;/strong&gt; &lt;code&gt;VideoEncoder.setAverageBitRate&lt;/code&gt; no longer holds its internal lock across &lt;code&gt;VTSessionSetProperty&lt;/code&gt;, eliminating the AB-BA deadlock with VideoToolbox's synchronous frame output callback that could hang video on initial connect or freeze the picture mid-session while cursor and keyboard input kept running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Migrated legacy edge-clipping display settings (iOS):&lt;/strong&gt; existing installs upgrading from pre-2026.12.10.7 builds that still had the old &lt;strong&gt;Picture: Fill&lt;/strong&gt; + &lt;strong&gt;Hide menu bar: On&lt;/strong&gt; default pair saved now migrate once to &lt;strong&gt;Picture: Fit&lt;/strong&gt; + &lt;strong&gt;Hide menu bar: Off&lt;/strong&gt; (so left and right window edges and the Mac menu bar aren't cropped off), while preserving any deliberate choices made afterward.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.11.3/TapTop-0.1.0-2026.12.11.3.dmg" length="9571714" type="application/octet-stream" sparkle:edSignature="RDSOhNWqfoUCnUg8pAcDvR4aDrlsaeJWry96mC0/kKaSt00dXBSxK1ahGswF/Ubjybks5SSTxv4TNqq1IpmwCQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.11.2)</title>
       <pubDate>Fri, 11 Dec 2026 19:56:40 GMT</pubDate>
       <sparkle:version>2026.12.11.2</sparkle:version>
