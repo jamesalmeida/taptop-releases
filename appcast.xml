@@ -6,6 +6,24 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.10.7)</title>
+      <pubDate>Fri, 11 Dec 2026 03:31:39 GMT</pubDate>
+      <sparkle:version>2026.12.10.7</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Live Mac audio streaming, on-device voice dictation, full unclipped display edges, and a corner-tucked HUD handle.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mac audio streaming &amp;amp; speaker mute:&lt;/strong&gt; live 48 kHz stereo AAC-LC audio now streams from your Mac to your iPhone, iPad, or Mac client with a 40 ms jitter buffer and A/V sync. Your Mac's speakers mute automatically during audio sessions (&lt;strong&gt;Settings → Sound → Mute this Mac during sessions&lt;/strong&gt;, on by default) and restore on End Session, quit, detach grace expiry, crash, or reboot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;iOS Sound controls &amp;amp; interruptions:&lt;/strong&gt; Session Settings adds &lt;strong&gt;Mute audio&lt;/strong&gt;, &lt;strong&gt;Volume&lt;/strong&gt;, an output picker (speaker / AirPods / AirPlay), and per-Mac &lt;strong&gt;Background audio&lt;/strong&gt; (keeps audio playing when you switch apps or lock the phone). Calls, Siri, AirPods route changes, and dictation pause/resume audio cleanly without ending the session. Mac clients get a &lt;strong&gt;Sound&lt;/strong&gt; toolbar menu (&lt;code&gt;⇧⌘M&lt;/code&gt; to mute).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;On-device voice dictation (iOS):&lt;/strong&gt; the keyboard's mic key now dictates directly into the focused Mac app using strict on-device speech recognition (audio never leaves your device). Tap for hands-free or hold for push-to-talk, with a live waveform, local interim text, a first-use permission primer, and a slashed-mic Open Settings state if access is denied.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more clipped display edges (iOS):&lt;/strong&gt; new installs and Macs with default settings now use &lt;strong&gt;Picture: Fit&lt;/strong&gt; and show the Mac menu bar, keeping the top (menu bar and notch-area apps), left, and right edges fully visible. Existing saved settings are kept — if you changed settings on an earlier build and still see cut-off edges, set &lt;strong&gt;Picture&lt;/strong&gt; to &lt;strong&gt;Fit&lt;/strong&gt; and turn off &lt;strong&gt;Hide menu bar&lt;/strong&gt; in App Settings and per-Mac session settings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Corner HUD handle (iOS):&lt;/strong&gt; the collapsed &lt;code&gt;⌄&lt;/code&gt; button now sits 4 pt from the display corner with a sleeker 32 pt circle inside the same 44 pt touch target.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster video encode (Mac):&lt;/strong&gt; capture now defaults to &lt;code&gt;420v&lt;/code&gt; (native HEVC format), cutting synthetic 1080p60 encode latency from 6.9 ms to 5.9 ms p50 on M4.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bulleted release notes:&lt;/strong&gt; macOS Sparkle updates now show bulleted changelogs, and TestFlight builds automatically populate &lt;strong&gt;What to Test&lt;/strong&gt; from these notes.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.10.7/TapTop-0.1.0-2026.12.10.7.dmg" length="8885939" type="application/octet-stream" sparkle:edSignature="lUvzBZ69aoLDv8KafNhuIF8OuXODN70KOMZVzsqZGtUz3fvfbD5NCNZezb3jLDth0Wk9WL0s7PcorOvPuYtYDQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.10.6)</title>
       <pubDate>Thu, 10 Dec 2026 23:56:59 GMT</pubDate>
       <sparkle:version>2026.12.10.6</sparkle:version>
