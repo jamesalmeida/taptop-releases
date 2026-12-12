@@ -6,6 +6,22 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.12.2)</title>
+      <pubDate>Sat, 12 Dec 2026 19:01:24 GMT</pubDate>
+      <sparkle:version>2026.12.12.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Full-width keyboard on iPhone Duo, a balanced connecting screen, End Session that always closes, and Macs that wake their sleeping displays for a session.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Full-width keyboard and shortcut bar on iPhone Duo (iOS):&lt;/strong&gt; in landscape and on the outer display, the docked keyboard, shortcut bar, settings drawer, and input mode chooser now reach the edge beside the Duo's vertical sidebar instead of leaving an 84 pt black gap on one side.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Balanced connecting screen (iOS):&lt;/strong&gt; the laptop, rings, and status text on the connecting screen now sit centered together, clear of the Duo laptop crease, with &lt;strong&gt;Cancel&lt;/strong&gt; reachable at every size.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;End Session always closes (iOS):&lt;/strong&gt; ending a session from the End Session alert, a confirmation dialog, or a settings sheet no longer leaves the session screen frozen until you force-quit the app.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sleeping Mac displays wake for a session (Mac):&lt;/strong&gt; if your Mac's display was asleep, starting or resuming a session now wakes it instead of showing a black screen, remote mouse and keyboard input wakes it too, and the display stays awake for the rest of the session.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fewer "Display Restore Needed" alerts (Mac):&lt;/strong&gt; a brief macOS Accessibility error while moving windows back at the end of a session is now retried once instead of stopping restore.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.12.2/TapTop-0.1.0-2026.12.12.2.dmg" length="10566840" type="application/octet-stream" sparkle:edSignature="tQXd+uQkTEBx0JyJRuDHG5KQLiT611SLSn8RRzC9J5tYFTGY9GtQdQ1IM2N7BWx/b7e28Oit9v0HpBWLRrD7Ag==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.1)</title>
       <pubDate>Sat, 12 Dec 2026 09:09:54 GMT</pubDate>
       <sparkle:version>2026.12.12.1</sparkle:version>
