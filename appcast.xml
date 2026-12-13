@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.12.3)</title>
+      <pubDate>Sun, 13 Dec 2026 00:20:16 GMT</pubDate>
+      <sparkle:version>2026.12.12.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Unlock closed-lid Macs on power, start sessions while locked, and remotely run Put Windows Back on paused Macs.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Unlock closed-lid Macs and start sessions while locked (Mac + iOS):&lt;/strong&gt; connecting to a sleeping or locked MacBook with its lid closed no longer gets stuck on &lt;strong&gt;Unlocking…&lt;/strong&gt; or times out waiting for the first video frame. The Mac now wakes its display, accepts unlock requests while setting up the virtual display, handles closed-lid display setups cleanly, and starts sessions while locked until you unlock.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Unlock recovery on timeout or disconnect (iOS + Mac client):&lt;/strong&gt; remote unlock attempts now time out cleanly after 15 seconds if the Mac does not answer and clear in-flight attempts on disconnect instead of hanging indefinitely.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Remote Put Windows Back for paused Macs (iOS + Mac):&lt;/strong&gt; when a Mac is paused on &lt;strong&gt;Display Restore Needed&lt;/strong&gt;, you can now choose &lt;strong&gt;Put Windows Back&lt;/strong&gt; directly from your iPhone, iPad, or Mac client to restore its display and windows over the encrypted management channel and reconnect automatically (requires this build on the Mac too; older Mac builds show an update prompt).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.12.3/TapTop-0.1.0-2026.12.12.3.dmg" length="10699308" type="application/octet-stream" sparkle:edSignature="V/g72sKB3V6Uj/FmsFmM5lWWVETOXYSKVytG+nDxz1kRCZwZnuSMNcITx6ODbgVLDl6GMJ30c9A0oU0FEkHuBg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.2)</title>
       <pubDate>Sat, 12 Dec 2026 19:01:24 GMT</pubDate>
       <sparkle:version>2026.12.12.2</sparkle:version>
