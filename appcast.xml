@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.12.6)</title>
+      <pubDate>Sun, 13 Dec 2026 07:46:57 GMT</pubDate>
+      <sparkle:version>2026.12.12.6</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Complete the app-to-daemon hand-off for fast user switching and login-window sessions.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Clean listener hand-off to TapTopDaemon (Mac):&lt;/strong&gt; approving &lt;strong&gt;Available for all users &amp;amp; at login window&lt;/strong&gt; now stops the per-user listener, deactivates the per-user internet relay, ends any old per-user session so your device reconnects to &lt;code&gt;TapTopDaemon&lt;/code&gt;, retries credential sync and port 7879 binding with fallback, and shows live daemon readiness (with a &lt;strong&gt;Retry Background Service&lt;/strong&gt; button if it isn't listening yet).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Immediate session-agent bootstrap and login-window input (Mac):&lt;/strong&gt; &lt;code&gt;TapTopDaemon&lt;/code&gt; now bootstraps &lt;code&gt;TapTopSessionAgent&lt;/code&gt; into the already-logged-in user's GUI session via &lt;code&gt;launchctl&lt;/code&gt;, answers &lt;code&gt;display_config&lt;/code&gt; with &lt;code&gt;display_state&lt;/code&gt;, configures pointer coordinates for the Login Window display, and does not block Login Window capture on Accessibility preflight. Mac only; no new TestFlight build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.12.6/TapTop-0.1.0-2026.12.12.6.dmg" length="20378541" type="application/octet-stream" sparkle:edSignature="poLpHt/G2wvfghmNKEfjBgx1LhwImtEMECG5iiKtgZHf1qacRi3gTb5zBboYlNk+ux0Whc2lA3Yt3NLAKRvaAw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.5)</title>
       <pubDate>Sun, 13 Dec 2026 07:12:55 GMT</pubDate>
       <sparkle:version>2026.12.12.5</sparkle:version>
