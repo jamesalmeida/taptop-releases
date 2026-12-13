@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.13.3)</title>
+      <pubDate>Sun, 13 Dec 2026 22:34:57 GMT</pubDate>
+      <sparkle:version>2026.12.13.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Cleaner shortcut bar, Spotlight in Quick Actions, Dock window switcher, Search Apps close button, and instant Mac app icons.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Spotlight and Mission Control in Quick Actions (iOS):&lt;/strong&gt; moved both buttons out of Row 1 to free up space for custom shortcuts and added &lt;strong&gt;Spotlight (Search Mac)&lt;/strong&gt; right next to &lt;strong&gt;Mission Control&lt;/strong&gt; and &lt;strong&gt;Right Click&lt;/strong&gt; inside Quick Actions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cleaner Dock and focused-window controls (iOS):&lt;/strong&gt; moved the &lt;strong&gt;Mac windows&lt;/strong&gt; menu to the right side of the Dock well (left of Search Apps) with a clearer window-stack icon; pulled &lt;strong&gt;Hide/Show Keyboard&lt;/strong&gt; out of the focused-window pill into its own standalone button so nothing overhangs the focus outline; and morphed the open &lt;strong&gt;Search Apps&lt;/strong&gt; button to a bold &lt;strong&gt;X&lt;/strong&gt; matching Quick Actions and Settings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Instant Search Apps icons (Mac + iOS):&lt;/strong&gt; extracts each Mac app's 64x64 pt icon directly instead of serializing full multi-resolution ~74 MB TIFFs, so Search Apps icons stream in milliseconds instead of stalling on placeholders, filling in top-to-bottom.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.13.3/TapTop-0.1.0-2026.12.13.3.dmg" length="20846411" type="application/octet-stream" sparkle:edSignature="x335KoN7L/8buACmOpuBP8avE0GyiLO9+VzjtSqH9n7QTPhlvrSyRqXtrjmrXj5x/ipk6kvVq//Ks66ZLeSPAQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.13.2)</title>
       <pubDate>Sun, 13 Dec 2026 20:20:18 GMT</pubDate>
       <sparkle:version>2026.12.13.2</sparkle:version>
