@@ -6,6 +6,18 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.12.5)</title>
+      <pubDate>Sun, 13 Dec 2026 07:12:55 GMT</pubDate>
+      <sparkle:version>2026.12.12.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fix the "Available for all users &amp;amp; at login window" toggle on macOS.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;All-users toggle now enables cleanly on fresh installs and upgrades (Mac):&lt;/strong&gt; treats macOS's initial &lt;code&gt;SMAppService.Status.notFound&lt;/code&gt; as "not registered yet" whenever the bundled daemon manifest is present, opens &lt;strong&gt;System Settings -&amp;gt; General -&amp;gt; Login Items &amp;amp; Extensions&lt;/strong&gt; automatically when approval is needed (including when &lt;code&gt;register()&lt;/code&gt; throws &lt;code&gt;EPERM&lt;/code&gt; while entering approval state), and refreshes status as soon as you switch back to TapTop. Mac only; no new TestFlight build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.12.5/TapTop-0.1.0-2026.12.12.5.dmg" length="20363945" type="application/octet-stream" sparkle:edSignature="uZckuTqlZKb6KMJ0SgkqMeecYJko0sTSW1ElDR1K1F8vJEyIKUccVyB4dE1IfixdEZ/VGZNFfjzAPTIJmR3zAg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.4)</title>
       <pubDate>Sun, 13 Dec 2026 04:48:38 GMT</pubDate>
       <sparkle:version>2026.12.12.4</sparkle:version>
