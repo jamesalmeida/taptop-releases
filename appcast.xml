@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.12.4)</title>
+      <pubDate>Sun, 13 Dec 2026 04:48:38 GMT</pubDate>
+      <sparkle:version>2026.12.12.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Opt-in all-users pre-login daemon, multi-user Mac naming and paired-Mac renaming, and hardened remote unlock.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;All-users and login-window support (Mac + iOS, opt-in):&lt;/strong&gt; administrators running TapTop from &lt;code&gt;/Applications&lt;/code&gt; can turn on &lt;strong&gt;Reachable for all users and at login&lt;/strong&gt; in &lt;strong&gt;Settings -&amp;gt; Connection&lt;/strong&gt; and approve TapTop in &lt;strong&gt;System Settings -&amp;gt; General -&amp;gt; Login Items &amp;amp; Extensions&lt;/strong&gt;. One pairing now covers every macOS user account on that Mac and follows the console across logout, fast user switching, and the login window, with live status banners on iPhone, iPad, iPhone Duo, and Mac clients.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Distinguish multi-user Macs and rename paired Macs (Mac + iOS):&lt;/strong&gt; Macs with more than one user account automatically append the account name when using per-user mode, &lt;strong&gt;Settings -&amp;gt; Connection&lt;/strong&gt; adds a custom display name field, and paired Macs can now be renamed from &lt;strong&gt;Your Macs&lt;/strong&gt; (&lt;code&gt;...&lt;/code&gt; menu or &lt;strong&gt;Details&lt;/strong&gt;) on iOS and from &lt;strong&gt;Connect to a Mac...&lt;/strong&gt; on macOS.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Top-pinned lock banner and hardened remote unlock (Mac + iOS):&lt;/strong&gt; pins the locked-Mac banner to the top of the display region so it never covers the connecting screen, polls lock state on liveness ticks if macOS misses a notification, waits for initial display setup before typing the password, and focuses and clears the lock screen field cleanly before entering each character.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.12.4/TapTop-0.1.0-2026.12.12.4.dmg" length="20360721" type="application/octet-stream" sparkle:edSignature="F98Ul2hIqfFvDZbOBSAeogE88Ye+e+9klEo1veqZbKoc2I0DskPD2A1vwrE0d5TDw0QvFWuyIvZxsKF8KzOeAg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.3)</title>
       <pubDate>Sun, 13 Dec 2026 00:20:16 GMT</pubDate>
       <sparkle:version>2026.12.12.3</sparkle:version>
