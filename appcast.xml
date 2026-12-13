@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.13.2)</title>
+      <pubDate>Sun, 13 Dec 2026 20:20:18 GMT</pubDate>
+      <sparkle:version>2026.12.13.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Search Apps launcher in the Dock, built-in Quick Actions drawer, and inline two-step Shortcut Builder with long-press editing.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Search Apps in the Dock (Mac + iOS):&lt;/strong&gt; a pinned &lt;strong&gt;Search Apps&lt;/strong&gt; button sits at the far right of the Dock well (with overflowing open apps fading cleanly before it). Tap it to search and launch any app installed on your Mac over the display region with prefix-first filtering, running-app indicators, on-demand icons, Return-to-launch, and a one-tap Spotlight fallback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Built-in Quick Actions drawer (Mac + iOS):&lt;/strong&gt; a permanent &lt;strong&gt;Quick Actions&lt;/strong&gt; starburst button sits in Row 1 alongside Spotlight and Mission Control (non-editable like Spotlight) and opens a smooth drawer in the lower deck with Undo/Redo/Copy/Paste, Region and Screen copy-shot captures (with a top confirmation toast), Mission Control, Right Click at cursor, one-tap iPhone/iPad to Mac clipboard hand-off, Media playback controls and Volume slider, and Downloads/Desktop/Documents/Home actions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Inline two-step Shortcut Builder and long-press editing (iOS):&lt;/strong&gt; creating or editing a shortcut now uses a guided two-step Keys and Icon/App flow with a live glowing bar preview, searchable icon picker, and anchored long-press popover with animated Move left/right reordering, Change, and Delete.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.13.2/TapTop-0.1.0-2026.12.13.2.dmg" length="20842528" type="application/octet-stream" sparkle:edSignature="8fdYdX9NE7VvqvbusUXBZOuPis49uWOZcXnqu61s+gw1m8Ydk4YEZowrBByuwEp2hM2e0sGLNT1bDVmrnhCMDg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.12.6)</title>
       <pubDate>Sun, 13 Dec 2026 07:46:57 GMT</pubDate>
       <sparkle:version>2026.12.12.6</sparkle:version>
