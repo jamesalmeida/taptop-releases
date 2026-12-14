@@ -6,6 +6,22 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.13.5)</title>
+      <pubDate>Mon, 14 Dec 2026 05:58:09 GMT</pubDate>
+      <sparkle:version>2026.12.13.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Self-healing Mac connection and pairing recovery, smarter Retry on Mac and iOS, compact Mac card update pill with pull-to-refresh, and docked Shortcut Builder.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Automatic recovery from the pre-login background helper (Mac):&lt;/strong&gt; disables the unfinished all-users pre-login daemon by default (&lt;code&gt;FeatureFlags.preloginDaemon = false&lt;/code&gt;) until full session feature parity and bench verification complete (#211). Macs that previously enabled it automatically unregister the background helper on launch (preserving working user pairings), reclaim port 7879, and return to the full-featured menu-bar host.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more split host keys or broken Retry (Mac):&lt;/strong&gt; stops minting a second host identity while the daemon is registered, reloads the QR code and network listener together when identity changes, rebuilds a fresh network listener whenever &lt;strong&gt;Retry&lt;/strong&gt; is clicked, and auto-recovers the listener on wake or session activation if it ever stopped.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smarter Try Again during pairing (iOS):&lt;/strong&gt; tapping &lt;strong&gt;Try Again&lt;/strong&gt; on &lt;strong&gt;Pair Mac&lt;/strong&gt; now resolves a restarted Mac by its current key or unique display name instead of failing on a stale Bonjour instance ID.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cleaner Mac card updates &amp;amp; pull to refresh (iOS):&lt;/strong&gt; moves the &lt;strong&gt;Update available&lt;/strong&gt; pill into the Mac card's top row so cards stay a steady height, shows the exact target version in the confirmation alert, adds pull-to-refresh on &lt;strong&gt;Your Macs&lt;/strong&gt; to reload Macs and check for updates on demand, hides background "Checking for updates…" clutter on cards, and enlarges the &lt;code&gt;•••&lt;/code&gt; menu hit target so tapping it never connects by mistake.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Docked Shortcut Builder (iOS):&lt;/strong&gt; docks the Shortcut Builder preview card cleanly onto the key picker keyboard.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.13.5/TapTop-0.1.0-2026.12.13.5.dmg" length="21134160" type="application/octet-stream" sparkle:edSignature="P04t62P7w4mjH3xuoC7v398MtIfkkdKvsIa8llLbeLe/lK0tp8xuC72ouVyInJte4AQLt0KkB8g+EHqnDgfzBQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.13.4)</title>
       <pubDate>Mon, 14 Dec 2026 01:42:23 GMT</pubDate>
       <sparkle:version>2026.12.13.4</sparkle:version>
