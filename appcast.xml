@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.13.4)</title>
+      <pubDate>Mon, 14 Dec 2026 01:42:23 GMT</pubDate>
+      <sparkle:version>2026.12.13.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Upright QR camera viewfinder on iPhone Duo and iPad, plus full pairing and update stability for the pre-login Mac daemon.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Upright QR scanner viewfinder in every orientation (iOS):&lt;/strong&gt; &lt;code&gt;QRCameraView&lt;/code&gt; now tracks &lt;code&gt;AVCaptureDevice.RotationCoordinator&lt;/code&gt; so rotating an unfolded iPhone Duo (or iPad/iPhone) between landscape and portrait keeps the camera preview right-side up instead of turning sideways.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;QR and 6-digit pairing with the pre-login Mac daemon (Mac):&lt;/strong&gt; when &lt;strong&gt;Available for all users &amp;amp; at login window&lt;/strong&gt; is enabled, &lt;code&gt;TapTopDaemon&lt;/code&gt; now handles both QR code and Nearby/Manual 6-digit pairing requests over authenticated XPC to &lt;code&gt;TapTop.app&lt;/code&gt; (showing approval panels, issuing QR codes from System Keychain, and syncing revocations).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more "Security Key Changed" after Mac updates (Mac):&lt;/strong&gt; prevents &lt;code&gt;TapTop.app&lt;/code&gt; from overwriting &lt;code&gt;TapTopDaemon&lt;/code&gt;'s System Keychain host identity on reconnect, reloads the exported identity when turning the daemon off, and restarts &lt;code&gt;TapTopDaemon&lt;/code&gt; cleanly when an app update replaces the bundle on disk.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.13.4/TapTop-0.1.0-2026.12.13.4.dmg" length="21128026" type="application/octet-stream" sparkle:edSignature="G7XTzdVpYK7kCBfqwCXsLp9FFcRc7DZLPB+oob52vI8Lk0WaRJMdhXimV8V+X/OfpmnqeQthdLduwcAiR0xrAA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.13.3)</title>
       <pubDate>Sun, 13 Dec 2026 22:34:57 GMT</pubDate>
       <sparkle:version>2026.12.13.3</sparkle:version>
