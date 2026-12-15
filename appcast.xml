@@ -6,6 +6,21 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.15.1)</title>
+      <pubDate>Tue, 15 Dec 2026 16:02:30 GMT</pubDate>
+      <sparkle:version>2026.12.15.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Low-latency Tailscale over 5G cellular streaming, pre-login daemon hardening, and accessibility &amp;amp; localization polish.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Smooth Tailscale over 5G cellular streaming (Mac + iOS):&lt;/strong&gt; automatically detects Tailscale tunnels (&lt;code&gt;100.64.0.0/10&lt;/code&gt;, &lt;code&gt;fd7a:115c:a1e0::/48&lt;/code&gt;, and tunnel interfaces), sizes UDP media fragments safely below WireGuard/5G MTUs with dynamic shrink on &lt;code&gt;EMSGSIZE&lt;/code&gt;, paces large video frames to prevent cellular bufferbloat, prioritizes live input/control traffic ahead of bulk app icons and clipboard payloads, and wires periodic video feedback, congestion detection, and keyframe-storm protection into adaptive bitrate so cellular sessions stay responsive instead of freezing or lagging.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pre-login daemon hardening and runtime flags (Mac, opt-in):&lt;/strong&gt; tightens shutdown/cancellation, CoreFoundation observer lifetimes, XPC proxy ownership, active-session teardown, broker restore retry handling, and runtime feature-flag wiring for the opt-in pre-login background helper (&lt;code&gt;FeatureFlags.preloginDaemon&lt;/code&gt; remains off by default).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accessibility and localization polish (iOS):&lt;/strong&gt; adds Escape key dismissal for Shortcut Builder and Quick Actions, normal-case VoiceOver labels and single-window Dock actions, Increase Contrast card borders, and localized spoken key names and templates in the Shortcut Builder.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transport and CI reliability:&lt;/strong&gt; fixes lab transport cancellation/timeout edge cases and adds per-package test watchdogs.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.15.1/TapTop-0.1.0-2026.12.15.1.dmg" length="21563834" type="application/octet-stream" sparkle:edSignature="RA7Z7bxtn+UizmxDx0P6UYrm55bBw2qYHSnhJGkYUA4T0zYvYubDiS6fqTYTii97wDoYSWJomm3Rp56joZ0HAQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.14.1)</title>
       <pubDate>Tue, 15 Dec 2026 03:50:01 GMT</pubDate>
       <sparkle:version>2026.12.14.1</sparkle:version>
