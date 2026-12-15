@@ -6,6 +6,21 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.14.1)</title>
+      <pubDate>Tue, 15 Dec 2026 03:50:01 GMT</pubDate>
+      <sparkle:version>2026.12.14.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Two-way Lock Mac on end and live Privacy curtain toggles, Dock long-press Quit and Close Window, and full session parity for the opt-in pre-login daemon.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Two-way Lock Mac on end sync (Mac + iOS):&lt;/strong&gt; toggling &lt;strong&gt;Lock Mac on end&lt;/strong&gt; in iOS Session Settings or &lt;strong&gt;Lock when a session ends&lt;/strong&gt; in Mac Settings now stays synced live in both directions and persists on the Mac, so ending a session always honors your latest choice.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Two-way live Privacy curtain toggle (Mac + iOS):&lt;/strong&gt; &lt;strong&gt;Privacy curtain&lt;/strong&gt; in iOS Session Settings is now a live two-way switch synced with Mac Settings — toggling it from either device raises or lowers the curtain immediately and persists the setting. Older Macs fall back to the read-only status row.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dock long-press Quit and Close Window (Mac + iOS):&lt;/strong&gt; long-pressing an open app icon in the Dock strip now labels window close actions &lt;strong&gt;Close Window&lt;/strong&gt; and adds a destructive &lt;strong&gt;Quit&lt;/strong&gt; action (also available for running apps with no open windows) to quit apps cleanly without leaving TapTop.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pre-login daemon session parity and media pipeline (Mac, opt-in):&lt;/strong&gt; brings full virtual display adaptation, Dock/window control, audio, clipboard, Search Apps, Quick Actions, remote unlock, strict in-order XPC media streaming, UDP NACK retransmits, synced detach grace period, and Login Window cursor/input support to the opt-in pre-login background helper (&lt;code&gt;FeatureFlags.preloginDaemon&lt;/code&gt; remains off by default while final bench verification completes).&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.14.1/TapTop-0.1.0-2026.12.14.1.dmg" length="21512011" type="application/octet-stream" sparkle:edSignature="UwmLjew9rQz+jYJiEbsEJIi4roLc1k0f4TuFw89gaV06cK0k1/cok+fZQvMYaJZAmZU6dZs7WJ36bZ4m/KrNBg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.13.5)</title>
       <pubDate>Mon, 14 Dec 2026 05:58:09 GMT</pubDate>
       <sparkle:version>2026.12.13.5</sparkle:version>
