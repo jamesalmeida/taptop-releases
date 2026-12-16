@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.4)</title>
+      <pubDate>Wed, 16 Dec 2026 22:24:08 GMT</pubDate>
+      <sparkle:version>2026.12.16.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Seamless post-login hand-off, Open at Login forwarding, and remote Put Windows Back for the pre-login daemon (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Seamless logout → login hand-off (Mac):&lt;/strong&gt; &lt;code&gt;TapTopSessionAgent&lt;/code&gt; now runs a bounded restore on logout (&lt;code&gt;applicationShouldTerminate&lt;/code&gt;), finishes orphaned journal reconciliation before connecting to &lt;code&gt;TapTopDaemon&lt;/code&gt;, and detects new macOS login sessions (&lt;code&gt;auditSessionID&lt;/code&gt;) so relaunching apps right after login never trap the host in "Display Restore Needed".&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open at Login returns TapTop to the menu bar (Mac):&lt;/strong&gt; forwards &lt;code&gt;loginwindow&lt;/code&gt;'s &lt;code&gt;aevt/oapp&lt;/code&gt; (&lt;code&gt;kAEOpenApplication&lt;/code&gt;) autolaunch event from &lt;code&gt;TapTopSessionAgent&lt;/code&gt; to &lt;code&gt;TapTop.app&lt;/code&gt; without stealing focus.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reliable remote Put Windows Back &amp;amp; hands-free Sparkle refresh (Mac):&lt;/strong&gt; lets the same detached device run remote &lt;strong&gt;Put Windows Back&lt;/strong&gt; instead of rejecting it as "host busy", wires &lt;code&gt;retryRestore()&lt;/code&gt; / &lt;code&gt;putWindowsBack()&lt;/code&gt; in &lt;code&gt;AquaAgentSessionController&lt;/code&gt;, waits between &lt;code&gt;SMAppService&lt;/code&gt; &lt;code&gt;unregister()&lt;/code&gt;/&lt;code&gt;register()&lt;/code&gt; after Sparkle updates, and refreshes Login Items status on &lt;code&gt;applicationDidBecomeActive&lt;/code&gt;. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.4/TapTop-0.1.0-2026.12.16.4.dmg" length="21661316" type="application/octet-stream" sparkle:edSignature="OBelu9vkVtIjRcDiNsHqXatSR3cSfSQr6Pt4+ReyexC4B8tgpXQmT9kryfRkxhey2DZaVZIEnfa9B61f1sasDA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.3)</title>
       <pubDate>Wed, 16 Dec 2026 21:25:49 GMT</pubDate>
       <sparkle:version>2026.12.16.3</sparkle:version>
