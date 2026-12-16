@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.5)</title>
+      <pubDate>Wed, 16 Dec 2026 23:58:24 GMT</pubDate>
+      <sparkle:version>2026.12.16.5</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Expose opt-in pre-login toggle by default and prevent disconnects during Fast User Switching (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Pre-login toggle available in Mac Settings by default (Mac):&lt;/strong&gt; enables &lt;code&gt;FeatureFlags.preloginDaemon&lt;/code&gt; by default so administrators see the opt-in &lt;strong&gt;Available for all users &amp;amp; at login window&lt;/strong&gt; switch in Settings → Connection (remains off per Mac until enabled).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No disconnect when Fast User Switching (Mac):&lt;/strong&gt; translates transient &lt;code&gt;SCStream&lt;/code&gt; &lt;code&gt;displayUnavailable&lt;/code&gt; / &lt;code&gt;capture_failed&lt;/code&gt; and &lt;code&gt;login_required&lt;/code&gt; agent events through &lt;code&gt;DaemonSessionBroker&lt;/code&gt; instead of forwarding fatal errors to the client during the ~175 ms window before macOS reports the console switch, and sets &lt;code&gt;AquaAgentSessionController&lt;/code&gt; to &lt;code&gt;.continueSession&lt;/code&gt; so &lt;code&gt;TapTopDaemon&lt;/code&gt; owns hand-off cleanly. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.5/TapTop-0.1.0-2026.12.16.5.dmg" length="21659243" type="application/octet-stream" sparkle:edSignature="iZ6SrcHHTPUmpoY1B2Cst7ZVMX5wt0jqm3G66pdewLpJa4NNspeP5SgXzh4j61XfCkBgPahTw30zNPLhOj4+Ag==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.4)</title>
       <pubDate>Wed, 16 Dec 2026 22:24:08 GMT</pubDate>
       <sparkle:version>2026.12.16.4</sparkle:version>
