@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.3)</title>
+      <pubDate>Wed, 16 Dec 2026 21:25:49 GMT</pubDate>
+      <sparkle:version>2026.12.16.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Automatic pre-login daemon recovery after Sparkle updates and non-blocking Settings toggle (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Automatic &lt;code&gt;SMAppService&lt;/code&gt; refresh after updates (Mac):&lt;/strong&gt; when a Sparkle update replaces &lt;code&gt;/Applications/TapTop.app&lt;/code&gt; and macOS invalidates the old &lt;code&gt;TapTopDaemon&lt;/code&gt; BTM registration (&lt;code&gt;exit(78)&lt;/code&gt;), &lt;code&gt;TapTop.app&lt;/code&gt; now detects the unreachable daemon on launch and automatically refreshes its &lt;code&gt;SMAppService&lt;/code&gt; registration (preserving System Keychain credentials) so &lt;code&gt;TapTopDaemon&lt;/code&gt;, Bonjour discovery, and &lt;code&gt;TapTopSessionAgent&lt;/code&gt; recover without manual intervention.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bounded timeouts on daemon management XPC (Mac):&lt;/strong&gt; adds a 3-second timeout and interruption fail-fast to daemon management XPC calls so the &lt;strong&gt;Available for all users &amp;amp; at login window&lt;/strong&gt; toggle in Settings never freezes if the background service isn't responding. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.3/TapTop-0.1.0-2026.12.16.3.dmg" length="21644473" type="application/octet-stream" sparkle:edSignature="Lv9M8kw6FwNmI87LGnYNAx0gICZu3WdWRvTEiOreGIXKRBALduq5AWKljZ8L3JjhgCXxTXcz7rdLr7Owm47CCw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.2)</title>
       <pubDate>Wed, 16 Dec 2026 20:25:05 GMT</pubDate>
       <sparkle:version>2026.12.16.2</sparkle:version>
