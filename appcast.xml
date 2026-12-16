@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.1)</title>
+      <pubDate>Wed, 16 Dec 2026 18:40:50 GMT</pubDate>
+      <sparkle:version>2026.12.16.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Pre-login session agent LaunchServices and Sparkle auto-restart fixes (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;TapTop menu-bar app always opens cleanly with pre-login mode enabled (Mac):&lt;/strong&gt; moves &lt;code&gt;TapTopSessionAgent&lt;/code&gt; into &lt;code&gt;Contents/Helpers/TapTopSessionAgent&lt;/code&gt; so LaunchServices no longer mistakes the background session agent for &lt;code&gt;/Applications/TapTop.app&lt;/code&gt; when opening TapTop from Finder, Spotlight, or Open at Login.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Automatic session agent restart and migration across Sparkle updates (Mac):&lt;/strong&gt; adds &lt;code&gt;BinaryReplacementWatcher&lt;/code&gt; and &lt;code&gt;NSXPCConnection.interruptionHandler&lt;/code&gt; teardown to &lt;code&gt;TapTopSessionAgent&lt;/code&gt; and &lt;code&gt;DaemonPairingXPCClient&lt;/code&gt;, bumps the daemon/agent IPC version, and automatically reloads (&lt;code&gt;bootout&lt;/code&gt; + &lt;code&gt;bootstrap&lt;/code&gt;) the &lt;code&gt;gui/&amp;lt;uid&amp;gt;&lt;/code&gt; LaunchAgent when the manifest changes so stale session agents never linger across updates. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.1/TapTop-0.1.0-2026.12.16.1.dmg" length="21636493" type="application/octet-stream" sparkle:edSignature="Wb9jj4HT0myywvlOw+fK1fzHlUgpIl8SeCn/GeV3Px2+AxmNc9ArhwWkmU/JMl65qm02vUqdWbod2JsPrcI6DQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.15.1)</title>
       <pubDate>Tue, 15 Dec 2026 16:02:30 GMT</pubDate>
       <sparkle:version>2026.12.15.1</sparkle:version>
