@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.7)</title>
+      <pubDate>Thu, 17 Dec 2026 02:28:52 GMT</pubDate>
+      <sparkle:version>2026.12.16.7</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fix Mac-to-Mac reconnect black screen and false Device Control permission errors after updates (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No false Device Control missing after updates (Mac):&lt;/strong&gt; ignores remote input and shortcut events before the session display adapts and adds a synchronous &lt;code&gt;IOHIDCheckAccess(kIOHIDRequestTypePostEvent)&lt;/code&gt; fallback alongside &lt;code&gt;CGPreflightPostEventAccess()&lt;/code&gt; so macOS 27's first-call async &lt;code&gt;kTCCServicePostEvent&lt;/code&gt; check can no longer race permission preflight on a freshly launched &lt;code&gt;TapTopSessionAgent&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clear Mac-to-Mac console status overlays (Mac):&lt;/strong&gt; stacks console status banners above keyboard-capture pills so they never overlap, and renders an actionable panel with &lt;strong&gt;Try Again&lt;/strong&gt; and &lt;strong&gt;End Session&lt;/strong&gt; instead of an endless black &lt;code&gt;Starting video…&lt;/code&gt; screen when the remote Mac reports a blocking permission or console error. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.7/TapTop-0.1.0-2026.12.16.7.dmg" length="21673369" type="application/octet-stream" sparkle:edSignature="oZugBBPyPMcx6J5gfljYxCR7TNnSEvMy+6e3iuDW/DzicHKI/ZQ1NLlXGAVbtpUStlDVaxBLCgyTQLF9edPzCA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.6)</title>
       <pubDate>Thu, 17 Dec 2026 01:35:49 GMT</pubDate>
       <sparkle:version>2026.12.16.6</sparkle:version>
