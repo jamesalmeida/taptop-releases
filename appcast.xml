@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.16.6)</title>
+      <pubDate>Thu, 17 Dec 2026 01:35:49 GMT</pubDate>
+      <sparkle:version>2026.12.16.6</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Seamless Fast User Switching without "Couldn't Start Video" disconnects and cleaner session-end restore (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;No "Couldn't Start Video" on Fast User Switching (Mac):&lt;/strong&gt; routes &lt;code&gt;ErrorCode.displayUnavailable&lt;/code&gt; from &lt;code&gt;TapTopSessionAgent&lt;/code&gt; through &lt;code&gt;DaemonSessionBroker&lt;/code&gt; instead of forwarding a fatal error during the ~150 ms window before macOS announces the console switch, keeping the connection up smoothly across user switches.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Coalesced session-end restore (Mac):&lt;/strong&gt; avoids running a duplicate &lt;code&gt;Put Windows Back&lt;/code&gt; pass when &lt;code&gt;TapTopDaemon&lt;/code&gt; sends &lt;code&gt;.restore(.sessionEnded)&lt;/code&gt; right after a client &lt;code&gt;bye&lt;/code&gt;. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.16.6/TapTop-0.1.0-2026.12.16.6.dmg" length="21659198" type="application/octet-stream" sparkle:edSignature="QJMhRQDPAqtTPw1itN6xrV+X46yCcKWYEZKuZ6BvOP7w22h4ZrG8lAPBipY8g1HFJiLxhxFPy6XJgY35SqM8Aw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.5)</title>
       <pubDate>Wed, 16 Dec 2026 23:58:24 GMT</pubDate>
       <sparkle:version>2026.12.16.5</sparkle:version>
