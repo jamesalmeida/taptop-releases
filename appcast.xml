@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.21.1)</title>
+      <pubDate>Mon, 21 Dec 2026 23:44:07 GMT</pubDate>
+      <sparkle:version>2026.12.21.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Post-motion text sharpening, Copy for AI troubleshooting, and pre-login daemon remote Sparkle updates (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Sharper static text after scrolling (Mac):&lt;/strong&gt; sends decaying post-motion settle frames once desktop motion pauses on constrained links (or after bursts/drops) so small terminal and editor text snaps crisp without forcing keyframe bandwidth spikes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Copy for AI troubleshooting &amp;amp; hosted skill (iOS + Mac):&lt;/strong&gt; adds a one-tap &lt;strong&gt;Copy for AI&lt;/strong&gt; action in Settings, Support Bundle preview, and error/permission overlays that copies a redacted diagnostic prompt linking to &lt;code&gt;https://elseware.link/SKILL.md&lt;/code&gt;, with &lt;code&gt;elseware://&lt;/code&gt; link redaction.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Remote Mac updates with pre-login daemon (Mac):&lt;/strong&gt; bridges remote Sparkle update checks, live download progress, and installs from &lt;code&gt;TapTopDaemon&lt;/code&gt; to the logged-in &lt;code&gt;TapTop.app&lt;/code&gt; over authenticated XPC, honoring session occupancy and &lt;strong&gt;Allow remote updates&lt;/strong&gt; while cleanly reporting unavailable at the Login Window.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.21.1/TapTop-0.1.0-2026.12.21.1.dmg" length="22885204" type="application/octet-stream" sparkle:edSignature="fdl2srVHlV1aNWsstp3Ebf34G7SqYQopZN56TtEtWTI2T/U5081zrybd+zNhPPQYqsktHpHZYBHFe1OTc+FwAg==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.20.3)</title>
       <pubDate>Mon, 21 Dec 2026 00:26:21 GMT</pubDate>
       <sparkle:version>2026.12.20.3</sparkle:version>
