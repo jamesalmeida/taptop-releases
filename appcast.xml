@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.20.3)</title>
+      <pubDate>Mon, 21 Dec 2026 00:26:21 GMT</pubDate>
+      <sparkle:version>2026.12.20.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Elseware portal app icons with in-app icon picker, visual animated Loading screen gallery, and loading style fix (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Visual animated Loading screen chooser (iOS):&lt;/strong&gt; tapping &lt;strong&gt;Settings → Display defaults → Loading screen&lt;/strong&gt; now opens a visual gallery sheet with a pinned live stage (&lt;strong&gt;Preview Reveal&lt;/strong&gt; and &lt;strong&gt;Shuffle&lt;/strong&gt; over a miniature Mac desktop) above a scrollable grid of live animated cards for every loading animation and &lt;strong&gt;Random&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Honors chosen loading screen &amp;amp; Random on connect (iOS):&lt;/strong&gt; fixes a bug where live connections always played &lt;strong&gt;Sling Ring Portal&lt;/strong&gt; even when another animation or &lt;strong&gt;Random&lt;/strong&gt; was selected.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Elseware portal app icons &amp;amp; in-app icon picker (iOS + Mac):&lt;/strong&gt; ships the new Elseware portal app icon on both iOS and macOS, plus an in-app &lt;strong&gt;App Icon&lt;/strong&gt; picker on iOS with light and dark Ocean, Cobalt, and Twilight variants.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.20.3/TapTop-0.1.0-2026.12.20.3.dmg" length="22664126" type="application/octet-stream" sparkle:edSignature="gz9oOPtXeuiTFhkSbpcX14gIG0aFKp8Dj0C3aMIbvfsK2PYb5K88L7qk0FwFPfUOrCH3n9/+3bjI0Qq9HdImCA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.16.7)</title>
       <pubDate>Thu, 17 Dec 2026 02:28:52 GMT</pubDate>
       <sparkle:version>2026.12.16.7</sparkle:version>
