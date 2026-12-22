@@ -6,6 +6,21 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.22.1)</title>
+      <pubDate>Tue, 22 Dec 2026 17:59:51 GMT</pubDate>
+      <sparkle:version>2026.12.22.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Mac session Quick Settings with Fill screen from dock, customizable portal menu-bar icon, settle-timer crash fix, and Elseware macOS display name (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Quick Settings popover in Mac session windows (Mac):&lt;/strong&gt; adds a &lt;strong&gt;Quick Settings&lt;/strong&gt; button in the session toolbar with live controls for &lt;strong&gt;Show virtual dock&lt;/strong&gt;, &lt;strong&gt;Fill screen from dock&lt;/strong&gt; (expands an app's window to fill the remote display when picked from the virtual dock; also persisted under &lt;strong&gt;Settings → Controlling Macs&lt;/strong&gt;), &lt;strong&gt;Text size&lt;/strong&gt;, &lt;strong&gt;Full-screen apps&lt;/strong&gt;, two-way &lt;strong&gt;Privacy curtain&lt;/strong&gt; and &lt;strong&gt;Lock Mac on end&lt;/strong&gt;, &lt;strong&gt;Forward system shortcuts&lt;/strong&gt;, &lt;strong&gt;Lock pointer&lt;/strong&gt;, live connection metrics, and &lt;strong&gt;End Session&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Customizable portal menu-bar icon (Mac):&lt;/strong&gt; replaces the macOS menu-bar icon with Elseware's swirling portal (adaptive White by default) and adds &lt;strong&gt;Settings → Appearance&lt;/strong&gt; with 8 color choices (White, Orange, Red, Pink, Purple, Blue, Green, Gold) plus live dark and light menu-bar previews.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fixed host crash during adaptive bitrate settle frames (Mac):&lt;/strong&gt; ensures &lt;code&gt;PostMotionSettleController&lt;/code&gt; always resumes a cancelled &lt;code&gt;DispatchSourceTimer&lt;/code&gt; before deallocation, preventing a &lt;code&gt;libdispatch&lt;/code&gt; &lt;code&gt;SIGTRAP&lt;/code&gt; crash when bitrate drops below 6 Mbps and motion resumes mid-settle.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Elseware display name on macOS (Mac):&lt;/strong&gt; sets &lt;code&gt;CFBundleName&lt;/code&gt; to &lt;strong&gt;Elseware&lt;/strong&gt; and compiles &lt;code&gt;en.lproj/InfoPlist.strings&lt;/code&gt; so Finder, Spotlight, and the menu bar display &lt;strong&gt;Elseware&lt;/strong&gt; while preserving in-place Sparkle updates and existing permissions. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.22.1/TapTop-0.1.0-2026.12.22.1.dmg" length="23203987" type="application/octet-stream" sparkle:edSignature="QWWoTWD5XlUbKB9zg8UijuE4GscdY5AwtLFelzSd4U3PxSXVWzMYhOe4Z1PZ/rYAKLgjgCH2v6gNQiQj0mQrBQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.21.4)</title>
       <pubDate>Tue, 22 Dec 2026 06:16:43 GMT</pubDate>
       <sparkle:version>2026.12.21.4</sparkle:version>
