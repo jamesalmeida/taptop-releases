@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.21.3)</title>
+      <pubDate>Tue, 22 Dec 2026 06:00:19 GMT</pubDate>
+      <sparkle:version>2026.12.21.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Mac client virtual dock and Search Apps, redesigned macOS windows, and auto-dismissing capture banner (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Virtual dock &amp;amp; Search Apps in Mac session windows (Mac):&lt;/strong&gt; adds the iOS-style virtual dock below the remote screen when controlling another Mac, with live open-app icons, active indicator, click to switch, right-click window actions and &lt;strong&gt;Quit&lt;/strong&gt;, a Mac windows menu, and &lt;strong&gt;Search Apps&lt;/strong&gt; (with Spotlight fallback). Enabled by default; toggleable live in &lt;strong&gt;Settings → Controlling Macs → Show virtual dock&lt;/strong&gt; or from the session window toolbar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Redesigned macOS windows (Mac):&lt;/strong&gt; aligns &lt;strong&gt;Connect to a Mac&lt;/strong&gt;, Home, Pairing, and Permissions with the iOS card and button design, including structured Mac cards and device detail sheets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-dismissing Mac capture banner (Mac):&lt;/strong&gt; automatically fades out the keyboard-capture hint banner and adds a close button so it stays out of the way during Mac-to-Mac sessions. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.21.3/TapTop-0.1.0-2026.12.21.3.dmg" length="23158172" type="application/octet-stream" sparkle:edSignature="ra7z8s5M5+jIRSlPHrm71EfQhUWvDFGy8Fl054mS0sTliWxY1qJOrS0afNbExnzbjeQxh04OoPacqgz3C/A/Bw==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.21.2)</title>
       <pubDate>Tue, 22 Dec 2026 00:46:03 GMT</pubDate>
       <sparkle:version>2026.12.21.2</sparkle:version>
