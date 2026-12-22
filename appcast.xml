@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.21.4)</title>
+      <pubDate>Tue, 22 Dec 2026 06:16:43 GMT</pubDate>
+      <sparkle:version>2026.12.21.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Animated Mac virtual dock reordering and focused-window traffic-light controls (Mac only).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Smooth active-app slide in Mac virtual dock (Mac):&lt;/strong&gt; animates apps sliding smoothly into place (with Reduce Motion support and auto-scroll to the leading edge) when switching apps so the active app gliding to the left is clear rather than abrupt.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Focused-window traffic lights beside the Mac virtual dock (Mac):&lt;/strong&gt; adds the focused window's app icon and Close, Minimize, and Zoom traffic-light buttons in an accent-outlined group to the left of the dock, matching the iOS session bar. Mac only; no new iOS build.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.21.4/TapTop-0.1.0-2026.12.21.4.dmg" length="23139048" type="application/octet-stream" sparkle:edSignature="Lg8Xqh/2Ic36vuE2BpceKMouePxCUnbEiqHZ5UC1pqEdDh3pMECR9MEpza/MnZU1y//DV9YVen1s1Per9s61CQ==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.21.3)</title>
       <pubDate>Tue, 22 Dec 2026 06:00:19 GMT</pubDate>
       <sparkle:version>2026.12.21.3</sparkle:version>
