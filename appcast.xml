@@ -6,6 +6,20 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.22.4)</title>
+      <pubDate>Tue, 22 Dec 2026 20:17:23 GMT</pubDate>
+      <sparkle:version>2026.12.22.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Descriptive Local Network permission errors, Fast User Switching detection, and onboarding Local Network checks (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Detect Local Network blocks during pairing and connecting (iOS + Mac):&lt;/strong&gt; detects macOS/iOS Local Network policy denials (&lt;code&gt;Local network prohibited&lt;/code&gt;) even when Bonjour resolution stalls until timeout, logs the typed transport failure, and replaces generic &lt;strong&gt;Can't reach your Mac&lt;/strong&gt; errors with a dedicated Local Network error and an &lt;strong&gt;Open Settings&lt;/strong&gt; recovery button alongside Tailscale/address fallback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fast User Switching guidance (Mac):&lt;/strong&gt; detects when multiple macOS user accounts are logged in concurrently and explains that another logged-in account's Local Network deny rule can block Elseware across users in Pairing, &lt;strong&gt;Connect to a Mac&lt;/strong&gt;, session error panels, and &lt;strong&gt;Permissions&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Active Local Network check in Permissions (Mac):&lt;/strong&gt; adds a lightweight outbound local-network policy check in the &lt;strong&gt;Permissions&lt;/strong&gt; window (with &lt;strong&gt;Check Local Network&lt;/strong&gt; / &lt;strong&gt;Try Again&lt;/strong&gt;) so outbound LAN blocks are caught during setup even when inbound listening succeeds.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.22.4/TapTop-0.1.0-2026.12.22.4.dmg" length="23619498" type="application/octet-stream" sparkle:edSignature="Bdn/TolXwoE5oGjbBEuVdEBaU4PJnOYDd/P+w2LS+PKNj2xk54gsTN7XIxBv+X8lGdOmJQ2QyOkHf+w7Yg5mCA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.22.1)</title>
       <pubDate>Tue, 22 Dec 2026 17:59:51 GMT</pubDate>
       <sparkle:version>2026.12.22.1</sparkle:version>
