@@ -6,6 +6,19 @@
     <description>Updates for TapTop for Mac (alpha).</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.0 (2026.12.21.2)</title>
+      <pubDate>Tue, 22 Dec 2026 00:46:03 GMT</pubDate>
+      <sparkle:version>2026.12.21.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Delay-gradient congestion control and smoother low-overhead HEVC streaming (iOS + Mac).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Hybrid delay-gradient congestion control (iOS + Mac):&lt;/strong&gt; adds IETF GCC Trendline and windowed min-OWD queuing-delay estimation over an optional 8-byte &lt;code&gt;video_feedback&lt;/code&gt; trailer (capability &lt;code&gt;0x00A5&lt;/code&gt;) so streams back off early on growing bufferbloat without collapsing bitrate on isolated wireless packet loss, while keeping relay caps, quality lock, and legacy peer compatibility intact.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smoother HEVC cadence &amp;amp; lower keyframe spikes (Mac):&lt;/strong&gt; extends the default periodic HEVC keyframe interval from 10 s to 60 s to cut periodic bitrate spikes on clean links and adds 15% &lt;code&gt;SCStreamConfiguration.minimumFrameInterval&lt;/code&gt; headroom (&lt;code&gt;0.85 / fps&lt;/code&gt;) to prevent half-rate capture drops from display timer jitter.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/jamesalmeida/taptop-releases/releases/download/mac-0.1.0-2026.12.21.2/TapTop-0.1.0-2026.12.21.2.dmg" length="22963922" type="application/octet-stream" sparkle:edSignature="vOkCuKcKM7HZ7fWK33/E/Rlq4/Zvbbrxd9uNo0PSbIIc3V/oSdpUa//baVyseMxG8SYWxtilM6kzdXt+oMD3BA==" />
+    </item>
+    <item>
       <title>Version 0.1.0 (2026.12.21.1)</title>
       <pubDate>Mon, 21 Dec 2026 23:44:07 GMT</pubDate>
       <sparkle:version>2026.12.21.1</sparkle:version>
